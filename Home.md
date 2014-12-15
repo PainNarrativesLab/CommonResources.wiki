@@ -39,7 +39,8 @@ The [LitReviewWiki](LitReviewWiki) is a resource for scholarly literature on nar
 
 # Instructions for contributing
 * What we need
-* [How to contribute](HowToContribute)
+* [How to contribute to programming aspects of the project](HowToContributeProgramming)
+* [How to contribute to the literature review ](HowToContributeLitReview)
 
 # Learning programming
 
