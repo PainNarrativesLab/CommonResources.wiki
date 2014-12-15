@@ -1,8 +1,11 @@
 # Student involvement
 Any CSUN student is invited to be involved with this project. All contributions will be publicly documented on GitHub. Thus you will be able to demonstrate your contributions and skills to future employers. 
 
+For substantial contributions, Professor Swenson will provide a letter of reference attesting to your skills and contributions. See the [special statuses page](SpecialStatuses) for more information.
+
+
+
 ## Special statuses
-For substantial contributions, Professor Swenson will provide a letter of reference attesting to your skills and contributions.
 ### Co-authors
 Students who participate in authoring published work will be listed as co-authors. 
 * Requirements
