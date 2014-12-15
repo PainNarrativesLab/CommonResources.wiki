@@ -7,7 +7,7 @@ For substantial contributions, Professor Swenson will provide a letter of refere
 Students who participate in authoring published work will be listed as co-authors. (Details to be announced).
   
 ### SnakeCharmer
-    Students who make substantial contributions to the programming aspects of this project will be eligible for a letter of reference from Professor Swenson recognizing their skills with the languages and technologies used. . 
+Students who make substantial contributions to the programming aspects of this project will be eligible for a letter of reference from Professor Swenson recognizing their skills with the languages and technologies used. . 
 * Requirements
     * (Details to be announced)
 * What you get
@@ -15,6 +15,9 @@ Students who participate in authoring published work will be listed as co-author
     * Special recognition available for skill with python libraries (e.g, Pandas, NetworkX)
 
 ### DatabaseRelater
+Students who make substantial contributions to the management of the project MySQL database and who help in developing the queries used by other aspects of the project are eligible for special recognition.
+* Requirements
+* What you get
     * Letter attesting competence with MySQL databases
 
 ### LitReviewer
