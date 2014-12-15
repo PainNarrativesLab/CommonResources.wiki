@@ -15,8 +15,3 @@
 ## Step 4: Submit a pull request
 * Once your code passes the unit tests, submit a pull request.
 * Your code will be reviewed and merged into the project. 
-
-
-
-
-# Getting started (literature review)
