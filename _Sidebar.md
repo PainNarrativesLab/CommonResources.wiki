@@ -7,3 +7,4 @@
 
 # Resources
 [Common resources wiki](https://github.com/PainNarrativesLab/CommonResources/wiki/)
+[Contributing to Lit Review](https://github.com/PainNarrativesLab/CommonResources/wiki/HowToContributeLitReview)
