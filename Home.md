@@ -13,9 +13,10 @@ The [LitReviewWiki](LitReviewWiki) is a resource for scholarly literature on nar
 * [How to contribute to the literature review ](HowToContributeLitReview)
 
 # Technical resources
-## Project style
-### Python
+### Python coding style
 Try to adhere to the [Google Python style guide](http://google-styleguide.googlecode.com/svn/trunk/pyguide.html) 
+### Database structure guidelines
+These documents describe the [MySQL schemas](MySQLSchemas) we use and other [best practices](DataOrganization) for organizing and storing data.
 
 # Learning programming
 Most of what you learn in this project will be self-taught and from working with other contributors. If you've never programmed before, no problem! The best way to learn is to jump in and do it. 
