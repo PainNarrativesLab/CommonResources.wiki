@@ -18,8 +18,11 @@ Most of what you learn in this project will be self-taught and from working with
 The following are some basic resources for getting enough of a hang of what's going on to jump in.
  
 ## Resources for learning the programming languages we use
-* [Learning Python}(LearningPython)
-* [A Python Course for the Humanities](http://fbkarsdorp.github.io/python-course/)
+### Python
+* [Learning Python](LearningPython)
+* [A Python Course for the Humanities](http://fbkarsdorp.github.io/python-course/)  
+
+### MySQL
 * [Learning MySQL](LearningMySQL)
 
 ## Resources for learning about data mining/knowledge discovery
