@@ -3,8 +3,10 @@ This contains links and summaries of scholarly articles pertaining to the projec
 
 # Guidelines for contributing
 ### Journals page
+
 ### Articles page
+* Please add a link to the journal publishing the article to the journals list
 
 # Main pages
-[Relevant journals](RelevantJournals)
+[Relevant journals](RelevantJournals)  
 [Articles](Articles)
