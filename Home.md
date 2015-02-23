@@ -36,4 +36,6 @@ The following are some basic resources for getting enough of a hang of what's go
 
 ## Resources for learning about the development process
 We follow a rough [test-driven development](LearningTestDrivenDevelopment) methodology. In brief, that means for each task, before you start writing code, you figure out what the code needs to do. Then you write tests on the basis of these requirements that the code will need to pass. Only then do you start coding!
- 
+
+# Other articles of interest
+* [Data science democratized](http://radar.oreilly.com/2010/07/data-science-democratized.html)
