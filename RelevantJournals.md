@@ -1,7 +1,9 @@
 # Overview
 This is a list of journals which publish material related to our research.
 
-Please include the journal name as a link to a page containing the details
+# Guidelines for contributing
+* Please include the journal name as a link to a page containing the details
+* Please add letters of the alphabet as necessary
 
 # Journals
 
