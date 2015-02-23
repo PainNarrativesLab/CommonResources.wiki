@@ -11,6 +11,7 @@
 * If there are unit tests for the code you are working on, make sure you take a look at them first. 
 * If you are working on something for which unit tests do not exist, write them before starting on to code.
 * Write your code to pass the tests.
+* Follow the relevant programming style guides [project styles](https://github.com/PainNarrativesLab/CommonResources/wiki#project-style)
 
 ## Step 4: Submit a pull request
 * Once your code passes the unit tests, submit a pull request.
