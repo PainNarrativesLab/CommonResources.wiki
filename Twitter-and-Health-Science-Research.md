@@ -1,17 +1,17 @@
-# Author: 
+# Author 
 Finfgeld-Connett, Deborah
-# Title: 
+# Title 
 Twitter and Health Science Research 
-# Year: 
+# Year 
 2014
-# Link:
+# Link
 
-# Abstract:
+# Abstract
 
-# Date added:
+# Date added
 2015-02-22
 
 # Added by
 @AdamSwenson
 
-# Relevance to our project:
+# Relevance to our project
