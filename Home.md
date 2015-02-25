@@ -15,6 +15,8 @@ The [LitReviewWiki](LitReviewWiki) is a resource for scholarly literature on nar
 # Technical resources
 ### Using github
 Weirdly, github has really helpful instructional manuals that (at least for me) are really hard to find. Here are some helpful ones:
+* [All guides](https://guides.github.com/)
+* [Using wikis](https://guides.github.com/features/wikis/) 
 * [Issue tracker](https://guides.github.com/features/issues/) (This is the tool we use for discussing topics and tasks.)
 * [Markdown syntax](https://guides.github.com/features/mastering-markdown/) (This is the syntax you use in writing comments, wiki entries, issues, etc.) 
  
