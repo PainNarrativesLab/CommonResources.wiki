@@ -18,4 +18,8 @@ This contains links to articles relevant to our project
 
 ## F
 [Finfgeld-Connett Twitter and Health Science Research 2014](Twitter and Health Science Research)
+
+##L
+[Lee JL, DeCamp M, Dredze M, Chisolm MS, Berger ZD. 
+What Are Health-Related Users Tweeting? A Qualitative Content Analysis of Health-Related Users and Their Messages on Twitter.](Lee What are Health Related Users tweeting?)  
 ## T
