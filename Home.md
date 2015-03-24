@@ -48,3 +48,6 @@ We follow a rough [test-driven development](LearningTestDrivenDevelopment) metho
 # Other articles of interest
 * [Data science democratized](http://radar.oreilly.com/2010/07/data-science-democratized.html)
 * [Relieving Pain in America](http://books.nap.edu/openbook.php?record_id=13172&page=1)
+
+# Misc software tools
+* [Twitter Natural Language Processor](http://www.ark.cs.cmu.edu/TweetNLP/) 
